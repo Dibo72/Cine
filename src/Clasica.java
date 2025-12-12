@@ -1,4 +1,11 @@
-package PACKAGE_NAME;
+public class Clasica extends Proyeccion{
 
-public class Clasica {
+    public Clasica(int precio, String titulo) {
+        super(precio, titulo);
+    }
+
+    @Override
+    int calcularPrecio() {
+        return getPrecio();
+    }
 }
